@@ -1,0 +1,2 @@
+here i we write in public folder of  amit.txt files because we are going to do public
+public means any one can going to see the project
